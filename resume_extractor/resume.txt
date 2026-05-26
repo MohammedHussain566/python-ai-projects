@@ -1,0 +1,129 @@
+P MOHAMMED HUSSAIN 
+
+ pinjarimohammedhussain@gmail.com| +91 9398430247 | Kurnool, Andhra Pradesh PROFESSIONAL_SUMMARY 
+Motivated Computer Science graduate with strong skills in Python, Object-Oriented Programming (OOPs), Data Structures, FastAPI, Flask Framework, PostgreSQL, Git, and REST API development. Hands-on experience in backend development, data transformation, and web application projects using Python and JavaScript. Quick learner with strong analytical and problem-solving abilities seeking an entry-level Python Developer role. 
+
+TECHNICAL_SKILLS 
+Programming Languages: 
+
+Python 
+
+Java  
+
+Web Technologies: 
+
+HTML 
+
+CSS 
+
+JavaScript 
+
+ReactJS 
+
+NodeJS 
+
+Database: 
+
+SQL 
+
+Postgres SQL 
+
+MongoDB 
+
+Oracle Database 
+
+Frameworks & Tools: 
+
+Flask 
+
+Fast API 
+
+REST API Development & Integration 
+
+Git / Version Control 
+
+EDUCATION 
+
+Bachelor of Technology (Computer Science and Engineering) 
+Brindavan Institute of Technology and Science, Kurnool 
+2020 – 2024 | 73% 
+
+Intermediate 
+Town Model Junior College, Kurnool 
+2020 | CGPA: 6.54 
+
+SSC (10th Class) 
+Kakatiya Public School, Kurnool 
+2018 | CGPA: 8.8INTERNSHIP EXPERIENCE 
+Software Development Intern 
+MakeSkilled, Hyderabad 
+Apr 2023 – Jun 2023 
+
+Developed a Block chain-based Money Transfer System using Ethereum 
+
+Implemented smart contracts using Solidity 
+
+Used Truffle Suite and Ganache for testing and deployment 
+
+Built backend services using Node.js and REST APIs 
+
+Collaborated with team members and practiced version control 
+
+PROJECTS 
+Swift Recognition of Skin Cancer (2024) 
+
+Developed a Flask-based web application to classify skin diseases using deep learning 
+
+Implemented Convolutional Neural Networks (CNN) using Tensor Flow and Keras 
+
+Built REST-based backend for processing medical images 
+
+Improved model accuracy through preprocessing and tuning 
+
+Designed user-friendly interface for uploading and analyzing images 
+
+Money Transfer Using Block chain (2023) 
+
+Built a secure block chain-based financial transaction system using Ethereum 
+
+Developed smart contracts for automation and validation of transactions 
+
+Integrated MetaMask wallet for authentication 
+
+Implemented backend services using Node.js and REST APIs 
+
+Ensured transparency and security using decentralized architecture 
+
+CERTIFICATIONS 
+
+Python 101 for Data Science – IBM Developer Skills Network 
+
+NPTEL Certification – Cloud Computing (IIT Kharagpur) 
+
+SOFT SKILLS 
+
+Communication 
+
+Analytical Thinking 
+
+Problem Solving 
+
+Adaptability 
+
+Team Collaboration 
+
+Time Management 
+
+LANGUAGES 
+
+English 
+
+Telugu 
+
+Hindi 
+
+DECLARATION 
+
+I hereby declare that the above information is true and correct to the best of my knowledge. 
+
+P Mohammed Hussain 
